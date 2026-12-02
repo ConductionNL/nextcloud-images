@@ -1,4 +1,4 @@
-FROM docker.io/library/nextcloud:33.0.11-fpm
+FROM docker.io/library/nextcloud:34.0.6-fpm
 
   RUN apt-get update && \
       apt-get install -y --no-install-recommends \
